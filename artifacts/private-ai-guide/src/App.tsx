@@ -39,7 +39,7 @@ const tools = {
   ],
 };
 
-function ToolCard({ name, url, description }: { name: string; url: string; description: string }) {
+function ToolCard({ name, url }: { name: string; url: string; description: string }) {
   return (
     <a
       href={url}
@@ -47,14 +47,11 @@ function ToolCard({ name, url, description }: { name: string; url: string; descr
       rel="noopener noreferrer"
       className="group block rounded-xl border border-white/10 bg-white/5 p-6 transition-all duration-200 hover:border-indigo-500/50 hover:bg-white/10"
     >
-      <div className="flex items-start justify-between gap-4">
-        <div className="flex-1">
-          <h3 className="text-lg font-semibold text-white group-hover:text-indigo-400 transition-colors duration-200">
-            {name}
-          </h3>
-          <p className="mt-2 text-sm leading-relaxed text-zinc-400">{description}</p>
-        </div>
-        <ExternalLink className="mt-1 h-4 w-4 shrink-0 text-zinc-500 group-hover:text-indigo-400 transition-colors duration-200" />
+      <div className="flex items-center justify-between gap-4">
+        <h3 className="text-lg font-semibold text-white group-hover:text-indigo-400 transition-colors duration-200">
+          {name}
+        </h3>
+        <ExternalLink className="h-4 w-4 shrink-0 text-zinc-500 group-hover:text-indigo-400 transition-colors duration-200" />
       </div>
     </a>
   );
@@ -127,8 +124,8 @@ function App() {
 
         {/* Proxy explanation */}
         <div className="mb-16 rounded-xl border border-white/5 bg-white/3 p-6">
-          <p className="text-sm leading-relaxed text-zinc-400">
-            <span className="font-medium text-zinc-300">How proxies work:</span> A proxy is a
+          <p className="text-base leading-relaxed text-zinc-400">
+            <span className="font-semibold text-zinc-200">How proxies work:</span> A proxy is a
             middle layer that sits between you and the AI model. Instead of sending prompts
             directly to ChatGPT, proxies bundle your queries with those of other users, helping
             you blend into the crowd. Tools like PayPerQ and Routstr let you pay in Bitcoin,
@@ -149,8 +146,8 @@ function App() {
 
         {/* Encrypted explanation */}
         <div className="mb-16 rounded-xl border border-white/5 bg-white/3 p-6">
-          <p className="text-sm leading-relaxed text-zinc-400">
-            <span className="font-medium text-zinc-300">How encrypted chatbots work:</span>{" "}
+          <p className="text-base leading-relaxed text-zinc-400">
+            <span className="font-semibold text-zinc-200">How encrypted chatbots work:</span>{" "}
             Similar to how Signal encrypts messages, these services encrypt your prompts before
             sending them. They are decrypted only inside a trusted environment, processed by
             AI, and the response is encrypted before being sent back. No intermediary can read
@@ -175,8 +172,8 @@ function App() {
 
         {/* Local explanation */}
         <div className="mb-16 rounded-xl border border-white/5 bg-white/3 p-6">
-          <p className="text-sm leading-relaxed text-zinc-400">
-            <span className="font-medium text-zinc-300">How local LLMs work:</span> Running AI
+          <p className="text-base leading-relaxed text-zinc-400">
+            <span className="font-semibold text-zinc-200">How local LLMs work:</span> Running AI
             locally means the model operates entirely on your own device — you can even use it
             without an internet connection. This offers the highest degree of privacy since no
             queries ever leave your computer. The trade-off is that personal hardware can only
