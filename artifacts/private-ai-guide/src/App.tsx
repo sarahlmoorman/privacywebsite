@@ -1,4 +1,4 @@
-import { ExternalLink, Shield, Server, Lock } from "lucide-react";
+import { ExternalLink, Server, Lock } from "lucide-react";
 
 const tools = {
   proxies: [
@@ -114,22 +114,6 @@ function App() {
           </p>
         </header>
 
-        {/* Risk callout */}
-        <div className="mb-16 rounded-xl border border-red-500/20 bg-red-500/5 p-6">
-          <div className="flex gap-4">
-            <Shield className="mt-0.5 h-5 w-5 shrink-0 text-red-400" />
-            <div>
-              <h3 className="font-semibold text-red-300">The Privacy Risk</h3>
-              <p className="mt-1 text-sm leading-relaxed text-zinc-400">
-                You can never be sure a prompt entered into a proprietary AI service will remain
-                private. Training pipelines are opaque, and authoritarian governments have
-                pressured tech companies to hand over user data in the past. The alternatives
-                below offer varying degrees of protection.
-              </p>
-            </div>
-          </div>
-        </div>
-
         {/* Proxies */}
         <Section
           icon={<Server className="h-6 w-6" />}
@@ -156,7 +140,7 @@ function App() {
         <Section
           icon={<Lock className="h-6 w-6" />}
           title="Encrypted Chatbots"
-          subtitle="End-to-end encrypted AI interactions — no one can read your prompts"
+          subtitle="End-to-end encrypted AI interactions with powerful, open-weight models."
         >
           {tools.encrypted.map((tool) => (
             <ToolCard key={tool.name} {...tool} />
@@ -217,13 +201,13 @@ function App() {
                 <tr className="bg-transparent hover:bg-white/3 transition-colors">
                   <td className="px-6 py-4 font-medium text-white">Proxies</td>
                   <td className="px-6 py-4 text-zinc-400">Partial</td>
-                  <td className="px-6 py-4 text-green-400">Frontier models</td>
+                  <td className="px-6 py-4 text-green-400">Frontier closed-sourced models</td>
                   <td className="px-6 py-4 text-green-400">Easy</td>
                 </tr>
                 <tr className="bg-transparent hover:bg-white/3 transition-colors">
                   <td className="px-6 py-4 font-medium text-white">Encrypted Chatbots</td>
                   <td className="px-6 py-4 text-green-400">Strong</td>
-                  <td className="px-6 py-4 text-green-400">Frontier models</td>
+                  <td className="px-6 py-4 text-green-400">Frontier open-weight models</td>
                   <td className="px-6 py-4 text-green-400">Easy</td>
                 </tr>
                 <tr className="bg-transparent hover:bg-white/3 transition-colors">
