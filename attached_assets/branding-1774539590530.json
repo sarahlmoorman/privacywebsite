@@ -1,0 +1,172 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Apple Color Emoji",
+      "role": "unknown"
+    },
+    {
+      "family": "Segoe UI Emoji",
+      "role": "unknown"
+    },
+    {
+      "family": "Segoe UI Symbol",
+      "role": "unknown"
+    },
+    {
+      "family": "Noto Color Emoji",
+      "role": "unknown"
+    },
+    {
+      "family": "SFMono-Regular",
+      "role": "monospace"
+    }
+  ],
+  "colors": {
+    "primary": "#1F263C",
+    "accent": "#1D4ED8",
+    "background": "#FFFFFF",
+    "textPrimary": "#666666",
+    "link": "#1D4ED8"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Apple Color Emoji",
+      "heading": "Apple Color Emoji"
+    },
+    "fontStacks": {
+      "heading": [
+        "ui-sans-serif",
+        "system-ui",
+        "sans-serif",
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji"
+      ],
+      "body": [
+        "ui-sans-serif",
+        "system-ui",
+        "sans-serif",
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji"
+      ],
+      "paragraph": [
+        "ui-sans-serif",
+        "system-ui",
+        "sans-serif",
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji"
+      ]
+    },
+    "fontSizes": {
+      "h1": "60px",
+      "h2": "60px",
+      "body": "16px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "6px"
+  },
+  "components": {
+    "input": {
+      "background": "#FAFAFA",
+      "textColor": "#000000",
+      "borderColor": "#CBCBCB",
+      "borderRadius": "6px",
+      "borderRadiusCorners": {
+        "topLeft": "6px",
+        "topRight": "6px",
+        "bottomRight": "6px",
+        "bottomLeft": "6px"
+      },
+      "shadow": "none"
+    },
+    "buttonPrimary": {
+      "background": "#1D4ED8",
+      "textColor": "#FFFFFF",
+      "borderColor": "#8FA0D7",
+      "borderRadius": "8px",
+      "borderRadiusCorners": {
+        "topLeft": "8px",
+        "topRight": "8px",
+        "bottomRight": "8px",
+        "bottomLeft": "8px"
+      },
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px"
+    },
+    "buttonSecondary": {
+      "background": "#F6F6F6",
+      "textColor": "#666666",
+      "borderRadius": "6px",
+      "borderRadiusCorners": {
+        "topLeft": "6px",
+        "topRight": "6px",
+        "bottomRight": "6px",
+        "bottomLeft": "6px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "https://lmstudio.ai/_next/static/media/lmstudio-app-logo.11b4d746.webp",
+    "favicon": "https://lmstudio.ai/favicon.ico",
+    "ogImage": "https://files.lmstudio.ai/6-model-link-og.png",
+    "logoHref": "File saved at: attached_assets/logoHref.html",
+    "logoAlt": "LM Studio"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 1,
+    "reasoning": "Selected #1 because it is visible, located in the header, links to the homepage, and matches the brand name 'LM Studio'.",
+    "confidence": 0.9,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 1,
+      "text": "Download for Linux (x86_64)0.4.7",
+      "reasoning": "Button #1 uses the vibrant brand color #1D4ED8 and has action-oriented text 'Download for Linux', making it the primary CTA."
+    },
+    "secondary": {
+      "index": 2,
+      "text": "Daemon",
+      "reasoning": "Button #2 has a different background color (#F6F6F6) and serves as a secondary option with less emphasis."
+    },
+    "confidence": 0.95
+  },
+  "personality": {
+    "tone": "modern",
+    "energy": "medium",
+    "targetAudience": "tech-savvy individuals interested in AI"
+  },
+  "designSystem": {
+    "framework": "tailwind",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.95,
+    "colors": 0.9,
+    "overall": 0.925
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 1,
+        "selectedLogoReasoning": "Selected #1 because it is visible, located in the header, links to the homepage, and matches the brand name 'LM Studio'.",
+        "confidence": 0.9
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}
